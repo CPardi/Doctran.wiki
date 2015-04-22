@@ -1,6 +1,6 @@
-##[Doctran Documentation](about)
+##[Doctran Documentation](Home)
 ### Introduction
- - [About](about)
+ - [About](Home)
  - [Prerequisites](prerequisites)
  - [Features](features)
 
