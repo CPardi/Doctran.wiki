@@ -40,7 +40,7 @@ Doctran can be supplied with the following options:
 * Project
 
     --project_info FILE,    
-    FILE is the name and/or path of the project's information file. More details about project files can be found [here](project_files.md).
+    FILE is the name and/or path of the project's information file. More details about project files can be found [here](project_files).
 
 * Themes
 
