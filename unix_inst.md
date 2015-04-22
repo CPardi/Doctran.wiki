@@ -1,4 +1,4 @@
-#Unix-like Installations
+#Unix-based Installations
 
 ## Installing
 Information about installing Doctran can be found [here](http://www.doctran.co.uk/pages/download).
