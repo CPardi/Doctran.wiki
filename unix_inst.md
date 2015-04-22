@@ -1,20 +1,6 @@
 #Unix-like Installations
 
-To install Doctran on Unix systems, such as Ubuntu or Mac, please make sure that your have installed the "mono-complete" package for your system. Details on how to do this can be found on Mono's [homepage](http://www.mono-project.com/download/).
-
-Once this is complete you are ready to install Doctran. This is can be done using the following steps:
-
- - Firstly, download the .tar.gz file for Unix-like installations from the releases folder of this repository. 
- - Untar the Doctran folder in the directory you wish to have Doctran installed. 
- - Open a terminal within the Doctran folder and run "sh ./INSTALL.sh".
- - You will be asked if you want to add a symbolic link from Doctran to your /usr/bin/ folder. This will allow you to call Doctran from any folder. Confirming will require root access and you will be prompted to enter your root password.
-
-You may now use Doctran by opening a terminal and typing 
-
-    Doctran [options] source_files
-For details on the available options type   
-
-    Doctran --help
+Information about installing Doctran can be found [here](http://www.doctran.co.uk).
 
 #Compiling from Source
 An Mono develop studio solution called "CommandLine" is included within the Commandline folder. This has the Commandline and base projects included. Compiling this solution using Mono Develop is the easiest way to start using Doctran base's source code.
