@@ -10,4 +10,4 @@
 
 ### Use
  - [Using Doctran](using.md)
- - [Doctran Comments](doctran_comments.md)
+ - [Doctran Comments](doctran_comments)
