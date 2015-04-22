@@ -6,7 +6,7 @@
 
 ### Installation
  - [Windows Systems](windows_inst)
- - [Unix-like Systems](unix_inst)
+ - [Unix-based Systems](unix_inst)
 
 ### Use
  - [Using Doctran](using)
