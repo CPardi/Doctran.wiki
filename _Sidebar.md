@@ -10,4 +10,5 @@
 
 ### Use
  - [Using Doctran](using)
+ - [Project Files](project)
  - [Doctran Comments](doctran_comments)
