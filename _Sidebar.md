@@ -1,13 +1,13 @@
-##[Doctran Documentation](about.md)
+##[Doctran Documentation](about)
 ### Introduction
- - [About](about.md)
- - [Prerequisites](prerequisites.md)
- - [Features](features.md)
+ - [About](about)
+ - [Prerequisites](prerequisites)
+ - [Features](features)
 
 ### Installation
- - [Windows Systems](windows_inst.md)
- - [Unix-like Systems](unix_inst.md)
+ - [Windows Systems](windows_inst)
+ - [Unix-like Systems](unix_inst)
 
 ### Use
- - [Using Doctran](using.md)
+ - [Using Doctran](using)
  - [Doctran Comments](doctran_comments)
