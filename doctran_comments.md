@@ -4,16 +4,16 @@ Fortran comments that begin with "!>" are treated as Doctran comments. Only whit
 
 Currently, three types of Doctran comment are available, which I have dubbed descriptions, named descriptions and information elements.
 
-Doctran comments can include text or xhtml segments to allow lists, tables, etc to be included within your documentation.
+Doctran comments can include text, xhtml segments to allow lists, tables, etc to be included within your documentation.
 
-If the documentation user has JavaScript enabled and an internet connection then you may include latex markup using [Mathjax notation](http://docs.mathjax.org/en/latest/start.html#putting-mathematics-in-a-web-page).
+If the documentation user has JavaScript enabled and an internet connection then you may include latex markup using [Mathjax notation](http://docs.mathjax.org/en/latest/start.html#putting-mathematics-in-a-web-page). 
 
 ##Descriptions
 A description can be placed anywhere within a block to describe that blocks purpose. In the case of declarations of variables-like objects, a description must be placed on the line directly beneath the declaration line. A variable-like object refers to variables, arguments and components.
 
 A description contains two components, a basic and a detailed component. Any line beginning with "!>" is read by Doctran as a basic component of a description. The basic description is used on the block it describe's documentation page, and in references to that block elsewhere in the documentation.
 
-The detailed part of a description is only seen within the blocks documentation page within its own section. Doctran will treat any line beginning with "!>>" as a detailed description component. Note, a variable-like object can only contain a basic description component.
+The detailed part of a description is only seen within the blocks documentation page within its own section. Doctran will treat any line beginning with "!>>" as a detailed description component. Note, a variable-like object can only contain a basic description component. Detailed descriptions can contain markdown if enabled (See [project files](project_files)). Note that section headings are given by `<h3>` tags in html or the `###` in markdown. Doctran will automatically make the content between headings foldable.
 
 If required, a description maybe split onto multiple lines by starting the next line with "!>" or "!>>" for basic and detailed components respectively.
 
