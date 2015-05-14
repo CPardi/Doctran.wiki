@@ -12,3 +12,4 @@
  - [Using Doctran](using)
  - [Project Files](project_files)
  - [Doctran Comments](doctran_comments)
+ - [Color Schemes](color_schemes)
