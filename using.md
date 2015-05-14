@@ -7,7 +7,7 @@ If you have chosen to add shortcut for the Doctran command prompt, then double c
 where the options and source_files arguments are described below.
 
 ## Unix
-If your on a Unix system, then open up a terminal to get started. If you ran the included installer script and choose to add Doctran to your /usr/bin, then you can call Doctran in the same way as in done on Windows installations described above.
+If your on a Unix system, then open up a terminal to get started. If you ran the included installer script and added Doctran to your /usr/bin, then you can call Doctran in the same way as shown above.
 
 ###Source Files
 A source file can be any file with the extension .f90 or with the non-standard, but commonly used, extensions .f95, .f03 or .f08. Please note that although the .f03 and .f08 are accepted by Doctran Fortran 2003 and 2008 constructs are not currently supported. To document source files with different extensions the --extensions flag, described below, can be used.
@@ -22,6 +22,12 @@ Doctran can be supplied with the following options:
 
     --plugins              
     This option forces Doctran to check the plugins folder with its installation path for any shared libraries present and write their names and version. Doctran will exit immediately after plugins have been checked.
+
+    --verbose VALUE  
+    Sets how much information should written to the screen. VALUE can be the following:
+    * 1 - No output apart from fatal errors.
+    * 2 - (Default) Basic information output. Statement of the current operation, warning messages and fatal errors are written to the screen.
+    * 3 - Detailed information output. Everything from 2 with a lot of information on what is processing.    
 
     --help, -h           
     Displays usage information.
@@ -46,6 +52,10 @@ Doctran can be supplied with the following options:
 
     --theme, -t NAME,       
     NAME is the name of the theme to be applied. (Default: Default)
+
+    --color_scheme, -c NAME    
+    NAME is the name of the color scheme to be used, see [Color Schemes](color_schemes). (Default: Default)
+
 
     --overwrite true/false    
     If true then the auxiliary files (css, scripts, etc.) and html files in the output directory will be overwritten. If false then just the html files will be overwritten. (Default: false)
