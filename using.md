@@ -2,7 +2,7 @@
 ## Windows
 If you have chosen to add shortcut for the Doctran command prompt, then double click it to get started. Once it has loaded you can call Doctran by typing
     
-    Doctran [options] source_files
+    doctran [options] source_files
 
 where the options and source_files arguments are described below.
 
